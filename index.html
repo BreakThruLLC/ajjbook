@@ -125,6 +125,9 @@ section{display:flow-root;}
 @media (max-width:640px){
   .split.right,.split.left{grid-template-columns:minmax(0,1fr);gap:18px;}
   .split.right .photo{order:-1;}
+  #problem .split .copy{display:contents;}
+  #problem .split .copy > p:first-child{order:-2;margin-bottom:0;}
+  #problem .split .copy > p{margin:0;}
   .photo{margin:0;}
   .photo img{aspect-ratio:4/3;object-fit:cover;object-position:50% 40%;}
   .split.right.bookrow{grid-template-columns:minmax(0,1fr);}
